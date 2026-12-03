@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "536513605848",
+    "project_id": "hidrosmart-4c285",
+    "storage_bucket": "hidrosmart-4c285.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536513605848:android:d41bb516be9d916adaa7ad",
+        "android_client_info": {
+          "package_name": "cl.ist.huertomvvm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoJ3Gbv8HfSeFsT8oz5H8ywKpKojqzjW0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

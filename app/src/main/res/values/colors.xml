@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HidroSmart Modern Palette -->
+    <color name="primary">#FF0A6847</color>
+    <color name="primary_dark">#FF074D35</color>
+    <color name="primary_light">#FF16A34A</color>
+    <color name="accent">#FF06D6A0</color>
+    <color name="accent_dark">#FF059669</color>
+
+    <!-- Gradient endpoints -->
+    <color name="gradient_start">#FF0A6847</color>
+    <color name="gradient_end">#FF134E5E</color>
+    <color name="gradient_accent_start">#FF06D6A0</color>
+    <color name="gradient_accent_end">#FF0891B2</color>
+
+    <!-- Surfaces -->
+    <color name="background">#FFF0FDF4</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_variant">#FFF7FEF9</color>
+    <color name="card_ia">#FFECFDF5</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FF0F172A</color>
+    <color name="text_secondary">#FF475569</color>
+    <color name="text_hint">#FF94A3B8</color>
+    <color name="text_on_dark">#FFFFFFFF</color>
+    <color name="text_on_dark_secondary">#B3FFFFFF</color>
+
+    <!-- Status -->
+    <color name="status_ok">#FF22C55E</color>
+    <color name="status_error">#FFEF4444</color>
+    <color name="status_ok_bg">#FFDBFCE7</color>
+    <color name="status_warning">#FFF59E0B</color>
+    <color name="status_warning_bg">#FFFFFBEB</color>
+    <color name="status_critical">#FFEF4444</color>
+    <color name="status_critical_bg">#FFFEE2E2</color>
+    <color name="status_info">#FF3B82F6</color>
+    <color name="status_info_bg">#FFDBEAFE</color>
+
+    <!-- Sensor Cards - Refined -->
+    <color name="card_temp">#FFFFF7ED</color>
+    <color name="card_temp_icon">#FFF97316</color>
+    <color name="card_humidity">#FFEFF6FF</color>
+    <color name="card_humidity_icon">#FF3B82F6</color>
+    <color name="card_ph">#FFF5F3FF</color>
+    <color name="card_ph_icon">#FF8B5CF6</color>
+    <color name="card_tds">#FFECFDF5</color>
+    <color name="card_tds_icon">#FF10B981</color>
+    <color name="card_light">#FFFFFBEB</color>
+    <color name="card_light_icon">#FFEAB308</color>
+    <color name="card_water">#FFEFF6FF</color>
+    <color name="card_water_icon">#FF0EA5E9</color>
+
+    <!-- Dashboard nav cards -->
+    <color name="nav_sensores">#FF059669</color>
+    <color name="nav_control">#FF0891B2</color>
+    <color name="nav_acceso">#FF7C3AED</color>
+    <color name="nav_ia">#FFF59E0B</color>
+
+    <!-- Misc -->
+    <color name="divider">#FFE2E8F0</color>
+    <color name="shadow">#1A000000</color>
+    <color name="overlay_dark">#33000000</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Header with gradient -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/gradient_primary"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_back"
+            android:padding="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/white"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="Volver" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sensores"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/white" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/tvSubtitulo"
+                android:text="Monitoreo en tiempo real"
+                android:textSize="12sp"
+                android:textColor="@color/text_on_dark_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Row 1: Temp + Humedad -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/surface"
+                    android:layout_marginEnd="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="18dp">
+                        <FrameLayout
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:layout_marginBottom="10dp">
+                            <View android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:background="@drawable/icon_circle_bg"
+                                android:backgroundTint="@color/card_temp_icon" />
+                            <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:gravity="center" android:text="🌡" android:textSize="20sp" />
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Temperatura" android:textSize="12sp"
+                            android:textColor="@color/text_secondary" android:layout_marginBottom="2dp" />
+                        <TextView android:id="@+id/tvTemperatura" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="-- °C" android:textSize="26sp"
+                            android:textStyle="bold" android:textColor="@color/text_primary" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:id="@+id/tvRangoTemp" android:text="Ambiente" android:textSize="10sp" android:textColor="@color/text_hint"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/surface"
+                    android:layout_marginStart="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="18dp">
+                        <FrameLayout
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:layout_marginBottom="10dp">
+                            <View android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:background="@drawable/icon_circle_bg"
+                                android:backgroundTint="@color/card_humidity_icon" />
+                            <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:gravity="center" android:text="💨" android:textSize="20sp" />
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Humedad" android:textSize="12sp"
+                            android:textColor="@color/text_secondary" android:layout_marginBottom="2dp" />
+                        <TextView android:id="@+id/tvHumedad" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="-- %" android:textSize="26sp"
+                            android:textStyle="bold" android:textColor="@color/text_primary" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Relativa" android:textSize="10sp" android:textColor="@color/text_hint"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- Row 2: Temp Agua + pH -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/surface"
+                    android:layout_marginEnd="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="18dp">
+                        <FrameLayout
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:layout_marginBottom="10dp">
+                            <View android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:background="@drawable/icon_circle_bg"
+                                android:backgroundTint="@color/card_water_icon" />
+                            <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:gravity="center" android:text="🌊" android:textSize="20sp" />
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Temp. Agua" android:textSize="12sp"
+                            android:textColor="@color/text_secondary" android:layout_marginBottom="2dp" />
+                        <TextView android:id="@+id/tvTempAgua" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="-- °C" android:textSize="26sp"
+                            android:textStyle="bold" android:textColor="@color/text_primary" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Solución" android:textSize="10sp" android:textColor="@color/text_hint"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/surface"
+                    android:layout_marginStart="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="18dp">
+                        <FrameLayout
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:layout_marginBottom="10dp">
+                            <View android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:background="@drawable/icon_circle_bg"
+                                android:backgroundTint="@color/card_ph_icon" />
+                            <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:gravity="center" android:text="🔬" android:textSize="20sp" />
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="pH" android:textSize="12sp"
+                            android:textColor="@color/text_secondary" android:layout_marginBottom="2dp" />
+                        <TextView android:id="@+id/tvPh" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="--" android:textSize="26sp"
+                            android:textStyle="bold" android:textColor="@color/text_primary" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:id="@+id/tvRangoPh" android:text="Óptimo: 5.5 – 6.5" android:textSize="10sp" android:textColor="@color/text_hint"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- Row 3: TDS + Luz -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/surface"
+                    android:layout_marginEnd="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="18dp">
+                        <FrameLayout
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:layout_marginBottom="10dp">
+                            <View android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:background="@drawable/icon_circle_bg"
+                                android:backgroundTint="@color/card_tds_icon" />
+                            <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:gravity="center" android:text="💧" android:textSize="20sp" />
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="TDS" android:textSize="12sp"
+                            android:textColor="@color/text_secondary" android:layout_marginBottom="2dp" />
+                        <TextView android:id="@+id/tvTds" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="-- ppm" android:textSize="26sp"
+                            android:textStyle="bold" android:textColor="@color/text_primary" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:id="@+id/tvRangoTds" android:text="Ópt: 500 – 1200" android:textSize="10sp" android:textColor="@color/text_hint"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="@color/surface"
+                    android:layout_marginStart="6dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="18dp">
+                        <FrameLayout
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:layout_marginBottom="10dp">
+                            <View android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:background="@drawable/icon_circle_bg"
+                                android:backgroundTint="@color/card_light_icon" />
+                            <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                                android:gravity="center" android:text="☀️" android:textSize="20sp" />
+                        </FrameLayout>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Luminosidad" android:textSize="12sp"
+                            android:textColor="@color/text_secondary" android:layout_marginBottom="2dp" />
+                        <TextView android:id="@+id/tvLuz" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="--" android:textSize="26sp"
+                            android:textStyle="bold" android:textColor="@color/text_primary" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Sensor LDR" android:textSize="10sp" android:textColor="@color/text_hint"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <!-- Water Level - Full width feature card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="3dp"
+                app:cardBackgroundColor="@color/surface">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="20dp" android:gravity="center_vertical">
+
+                    <FrameLayout
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
+                        android:layout_marginEnd="16dp">
+                        <View android:layout_width="match_parent" android:layout_height="match_parent"
+                            android:background="@drawable/icon_circle_bg"
+                            android:backgroundTint="@color/card_water_icon" />
+                        <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                            android:gravity="center" android:text="🚰" android:textSize="26sp" />
+                    </FrameLayout>
+
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Nivel de Agua" android:textSize="14sp"
+                            android:textColor="@color/text_secondary" />
+                        <TextView android:id="@+id/tvNivelAgua" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="--" android:textSize="22sp"
+                            android:textStyle="bold" android:textColor="@color/status_ok" android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
